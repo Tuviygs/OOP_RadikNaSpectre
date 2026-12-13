@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.nsu.oop.tuviygs"},{"l":"ru.nsu.oop.tuviygs.entities"},{"l":"ru.nsu.oop.tuviygs.entities.multiple.list"},{"l":"ru.nsu.oop.tuviygs.entities.multiple.table"},{"l":"ru.nsu.oop.tuviygs.entities.single"},{"l":"ru.nsu.oop.tuviygs.entities.utils"}];updateSearchResults();
